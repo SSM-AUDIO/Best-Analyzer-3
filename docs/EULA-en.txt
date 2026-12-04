@@ -1,0 +1,25 @@
+BEST ANALYZER 3 — END USER LICENCE AGREEMENT
+
+Copyright © 2026 SSM-Audio. All rights reserved.
+
+By downloading, installing, copying or using Best Analyzer 3 (the “Software”), you agree to these terms. If you do not agree, do not install or use it.
+
+1. Ownership
+SSM-Audio retains ownership of the Software and its name, artwork, text and original code. The Software is licensed, not sold. Components supplied under third-party licences remain subject to those licences; see THIRD_PARTY_NOTICES.md.
+
+2. Permission to use
+The Software is provided free of charge. You may install and use it on your computers to analyze audio and create finished musical works or recordings, including for commercial release. You may use as many instances as your projects require. Activation is required on each computer. You may not redistribute or sell the Software, modify it, bypass activation, or reverse engineer it except where applicable law does not allow that restriction.
+
+3. Activation and service
+Activation requires an email address and internet access. The service checks the address format but does not send a verification email. Activation tokens are signed, tied to the product and computer, and normally renew every seven days. The Software can continue offline while its token is valid. SSM-Audio may revoke an activation, block abuse, or set a minimum version; an older version may receive a grace period and then require an update. These service operations are described in the Privacy Policy.
+
+4. No warranty
+The Software is provided “as is” to the extent permitted by applicable law. Nothing in these terms limits rights that cannot be limited by law.
+
+5. Ending
+This permission ends if you materially breach these terms. Stop using and remove copies of the Software if that happens.
+
+6. General
+If a provision is unenforceable, the remaining provisions continue to apply. These terms do not replace the licence terms of third-party components.
+
+VST is a trademark of Steinberg Media Technologies GmbH.
