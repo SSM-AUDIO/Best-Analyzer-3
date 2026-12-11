@@ -1,5 +1,5 @@
 {
-  "version": "0.1.25",
-  "url": "https://ssm-audio.github.io/Best-Analyzer-3/download.html",
-  "notes": "Track correlation and oscilloscope, snapshot library, pink noise, improved performance."
+  "notes": "Transient analyzer, correlation trail and hold, Shit Control monitoring modes, performance improvements.",
+  "version": "0.1.26",
+  "url": "https://ssm-audio.github.io/Best-Analyzer-3/download.html"
 }
