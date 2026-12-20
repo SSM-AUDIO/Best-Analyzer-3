@@ -1,5 +1,5 @@
 {
-  "version": "0.1.27",
   "url": "https://ssm-audio.github.io/Best-Analyzer-3/download.html",
-  "notes": "Compressed library snapshots and persistent spectrum crosshair."
+  "version": "0.1.28",
+  "notes": "Keyboard note crosshair with a menu option."
 }
